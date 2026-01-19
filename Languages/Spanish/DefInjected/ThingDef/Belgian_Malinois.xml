@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- ThingDef: Belgian Malinois -->
+  <Belgian_Malinois.label>Malinois belga</Belgian_Malinois.label>
+  <Belgian_Malinois.description>
+El malinois belga es un perro pastor belga de tamaño mediano que a primera vista se asemeja al pastor alemán. Criado originalmente en Malinas, Bélgica, los malinois tienen una gran resistencia y disfrutan enormemente del trabajo. Son perros inteligentes y muy activos que destacan en muchas tareas. Además del pastoreo, también sobresalen en trabajos policiales, búsqueda y rescate, y en pruebas de rendimiento como la agilidad.
+  </Belgian_Malinois.description>
+
+  <!-- Tools -->
+  <Belgian_Malinois.tools.0.label>zarpa izquierda</Belgian_Malinois.tools.0.label>
+  <Belgian_Malinois.tools.1.label>zarpa derecha</Belgian_Malinois.tools.1.label>
+  <Belgian_Malinois.tools.3.label>cabeza</Belgian_Malinois.tools.3.label>
+
+  <!-- Race -->
+  <Belgian_Malinois.race.meatLabel>carne de perro</Belgian_Malinois.race.meatLabel>
+
+  <!-- PawnKindDef -->
+  <Belgian_Malinois.label>Malinois belga</Belgian_Malinois.label>
+  <Belgian_Malinois.labelPlural>Malinois belga</Belgian_Malinois.labelPlural>
+
+  <!-- Life stages -->
+  <Belgian_Malinois.lifeStages.0.label>Cachorro de malinois belga</Belgian_Malinois.lifeStages.0.label>
+  <Belgian_Malinois.lifeStages.0.labelPlural>Cachorros de malinois belga</Belgian_Malinois.lifeStages.0.labelPlural>
+
+</LanguageData>
