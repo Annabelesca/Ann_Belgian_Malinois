@@ -34,6 +34,4 @@ If you want to add a new language:
 - Compatible with current RimWorld versions
 - Does not overwrite vanilla animals
 
-## 📜 License
-See `LICENSE` file for details.
 
