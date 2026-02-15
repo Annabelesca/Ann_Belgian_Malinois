@@ -6,7 +6,13 @@ Adds the **Belgian Malinois** as a new animal to RimWorld.
 This mod supports multiple languages using RimWorld's built-in localization system.
 
 Currently included:
-- **English** (base language)
+- **Catalan**
+- **ChiseSimplified** (needs revision)
+- **English**
+- **French** (needs revision)
+- **German** (needs revision)
+- **Italian** (needs revision)
+- **Russian** (needs revision)
 - **Spanish**
 
 RimWorld will automatically use the correct language based on your game settings.

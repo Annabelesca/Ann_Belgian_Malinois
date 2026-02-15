@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- ThingDef -->
+<Belgian_Malinois.label>Belgischer Malinois</Belgian_Malinois.label>
+
+<Belgian_Malinois.description>Der Belgische Malinois ist ein mittelgroßer belgischer Schäferhund, der auf den ersten Blick einem Deutschen Schäferhund ähnelt. Ursprünglich in Mechelen, Belgien, gezüchtet, haben Malinois viel Ausdauer und arbeiten sehr gerne. Sie sind intelligente und sehr aktive Hunde, die in vielen Aufgaben hervorragend sind. Neben der Hütearbeit sind sie auch in Polizeiarbeit, Rettungseinsätzen und Leistungstests wie Agility erfolgreich.</Belgian_Malinois.description>
+
+<!-- Tools -->
+<Belgian_Malinois.tools.0.label>linke Pfote</Belgian_Malinois.tools.0.label>
+<Belgian_Malinois.tools.1.label>rechte Pfote</Belgian_Malinois.tools.1.label>
+<Belgian_Malinois.tools.3.label>Kopf</Belgian_Malinois.tools.3.label>
+
+<!-- Race -->
+<Belgian_Malinois.race.meatLabel>Hundfleisch</Belgian_Malinois.race.meatLabel>
+
+<!-- PawnKindDef -->
+<Belgian_Malinois.labelPlural>Belgischer Malinois</Belgian_Malinois.labelPlural>
+
+<!-- Life stages -->
+<Belgian_Malinois.lifeStages.0.label>Belgischer Malinois Welpe</Belgian_Malinois.lifeStages.0.label>
+<Belgian_Malinois.lifeStages.0.labelPlural>Belgischer Malinois Welpen</Belgian_Malinois.lifeStages.0.labelPlural>
+
+</LanguageData>

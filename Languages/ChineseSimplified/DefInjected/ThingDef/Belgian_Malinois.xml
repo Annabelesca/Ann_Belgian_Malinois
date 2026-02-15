@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- ThingDef -->
+<Belgian_Malinois.label>比利时马利诺犬</Belgian_Malinois.label>
+
+<Belgian_Malinois.description>比利时马利诺犬是一种中型比利时牧羊犬，乍一看与德国牧羊犬相似。最初在比利时梅亨（Malines）培育，马利诺犬精力充沛，非常喜欢工作。它们聪明且活跃，在许多任务中表现出色。除了放牧，它们在警务、搜救和敏捷等表演项目中也表现优异。</Belgian_Malinois.description>
+
+<!-- Tools -->
+<Belgian_Malinois.tools.0.label>左爪</Belgian_Malinois.tools.0.label>
+<Belgian_Malinois.tools.1.label>右爪</Belgian_Malinois.tools.1.label>
+<Belgian_Malinois.tools.3.label>头部</Belgian_Malinois.tools.3.label>
+
+<!-- Race -->
+<Belgian_Malinois.race.meatLabel>狗肉</Belgian_Malinois.race.meatLabel>
+
+<!-- PawnKindDef -->
+<Belgian_Malinois.labelPlural>比利时马利诺犬</Belgian_Malinois.labelPlural>
+
+<!-- Life stages -->
+<Belgian_Malinois.lifeStages.0.label>比利时马利诺犬幼犬</Belgian_Malinois.lifeStages.0.label>
+<Belgian_Malinois.lifeStages.0.labelPlural>比利时马利诺犬幼犬</Belgian_Malinois.lifeStages.0.labelPlural>
+
+</LanguageData>

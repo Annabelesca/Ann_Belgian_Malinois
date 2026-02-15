@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- ThingDef -->
+<Belgian_Malinois.label>Бельгийский малинуа</Belgian_Malinois.label>
+
+<Belgian_Malinois.description>Бельгийский малинуа — средняя бельгийская овчарка, на первый взгляд напоминающая немецкую овчарку. Первоначально выведена в Мелинсе, Бельгия, малинуа обладают большой выносливостью и любят работать. Они умные и очень активные собаки, отлично справляются с различными задачами. Помимо пастьбы, они также преуспевают в полицейской службе, поисково-спасательных операциях и спортивных соревнованиях, таких как аджилити.</Belgian_Malinois.description>
+
+<!-- Tools -->
+<Belgian_Malinois.tools.0.label>левая лапа</Belgian_Malinois.tools.0.label>
+<Belgian_Malinois.tools.1.label>правая лапа</Belgian_Malinois.tools.1.label>
+<Belgian_Malinois.tools.3.label>голова</Belgian_Malinois.tools.3.label>
+
+<!-- Race -->
+<Belgian_Malinois.race.meatLabel>собачье мясо</Belgian_Malinois.race.meatLabel>
+
+<!-- PawnKindDef -->
+<Belgian_Malinois.labelPlural>Бельгийский малинуа</Belgian_Malinois.labelPlural>
+
+<!-- Life stages -->
+<Belgian_Malinois.lifeStages.0.label>Щенок бельгийского малинуа</Belgian_Malinois.lifeStages.0.label>
+<Belgian_Malinois.lifeStages.0.labelPlural>Щенки бельгийского малинуа</Belgian_Malinois.lifeStages.0.labelPlural>
+
+</LanguageData>

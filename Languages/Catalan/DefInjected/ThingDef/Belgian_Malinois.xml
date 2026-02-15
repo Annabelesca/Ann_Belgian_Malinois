@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- ThingDef -->
+<Belgian_Malinois.label>Malinois belga</Belgian_Malinois.label>
+
+<Belgian_Malinois.description>El malinois belga és un gos pastor belga de mida mitjana que a primera vista s'assembla al pastor alemany. Criat originalment a Malines, Bèlgica, els malinois tenen molta resistència i gaudeixen molt treballant. Són gossos intel·ligents i molt actius que destaquen en moltes tasques. A més de pasturar, també destaquen en treballs policials, recerca i rescat, i en proves de rendiment com l'agilitat.</Belgian_Malinois.description>
+
+<!-- Tools -->
+<Belgian_Malinois.tools.0.label>pota esquerra</Belgian_Malinois.tools.0.label>
+<Belgian_Malinois.tools.1.label>pota dreta</Belgian_Malinois.tools.1.label>
+<Belgian_Malinois.tools.3.label>cap</Belgian_Malinois.tools.3.label>
+
+<!-- Race -->
+<Belgian_Malinois.race.meatLabel>carn de gos</Belgian_Malinois.race.meatLabel>
+
+<!-- PawnKindDef -->
+<Belgian_Malinois.labelPlural>Malinois belga</Belgian_Malinois.labelPlural>
+
+<!-- Life stages -->
+<Belgian_Malinois.lifeStages.0.label>Cadell de malinois belga</Belgian_Malinois.lifeStages.0.label>
+<Belgian_Malinois.lifeStages.0.labelPlural>Cadells de malinois belga</Belgian_Malinois.lifeStages.0.labelPlural>
+
+</LanguageData>

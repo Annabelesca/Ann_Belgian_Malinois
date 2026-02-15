@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- ThingDef -->
+<Belgian_Malinois.label>Malinois belge</Belgian_Malinois.label>
+
+<Belgian_Malinois.description>Le malinois belge est un chien de berger belge de taille moyenne qui ressemble à première vue à un berger allemand. Originaire de Malines, en Belgique, les malinois ont beaucoup d'endurance et aiment travailler. Ce sont des chiens intelligents et très actifs qui excellent dans de nombreuses tâches. En plus du pâturage, ils sont également performants dans le travail policier, la recherche et le sauvetage, ainsi que dans des épreuves de performance comme l'agilité.</Belgian_Malinois.description>
+
+<!-- Tools -->
+<Belgian_Malinois.tools.0.label>patte gauche</Belgian_Malinois.tools.0.label>
+<Belgian_Malinois.tools.1.label>patte droite</Belgian_Malinois.tools.1.label>
+<Belgian_Malinois.tools.3.label>tête</Belgian_Malinois.tools.3.label>
+
+<!-- Race -->
+<Belgian_Malinois.race.meatLabel>viande de chien</Belgian_Malinois.race.meatLabel>
+
+<!-- PawnKindDef -->
+<Belgian_Malinois.labelPlural>Malinois belge</Belgian_Malinois.labelPlural>
+
+<!-- Life stages -->
+<Belgian_Malinois.lifeStages.0.label>Chiot malinois belge</Belgian_Malinois.lifeStages.0.label>
+<Belgian_Malinois.lifeStages.0.labelPlural>Chiots malinois belge</Belgian_Malinois.lifeStages.0.labelPlural>
+
+</LanguageData>
